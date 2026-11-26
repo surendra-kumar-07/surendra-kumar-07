@@ -1,88 +1,49 @@
-<div align="center">
+# Somisetty Venkata Surendra Kumar
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:075985,100:06B6D4&height=180&section=header&text=Somisetty%20Venkata%20Surendra%20Kumar&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=AWS%20Cloud%20%E2%80%A2%20DevOps%20%E2%80%A2%20Infrastructure%20Automation&descSize=16&descColor=22D3EE&descAlignY=58&animation=fadeIn" alt="Header"/>
+**Cloud & DevOps Engineer** · AWS · CI/CD · Containers · Infrastructure as Code
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+cloud+infrastructure+that+scales;Automating+delivery+with+CI%2FCD+pipelines;Docker+%7C+Kubernetes+%7C+Terraform+%7C+AWS" alt="Typing animation"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-surendra--kumar--07-020617?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/surendra-kumar-07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/somisetty-venkata-surendra-kumar-48b086320/)
-[![Repositories](https://img.shields.io/badge/Repositories-075985?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surendra-kumar-07?tab=repositories)
-
-![Profile views](https://komarev.com/ghpvc/?username=surendra-kumar-07&label=PROFILE%20VIEWS&color=0891B2&style=flat-square)
-![Followers](https://img.shields.io/github/followers/surendra-kumar-07?style=flat-square&color=0891B2&label=FOLLOWERS)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/somisetty-venkata-surendra-kumar-48b086320/)
+[![GitHub](https://img.shields.io/badge/GitHub-surendra--kumar--07-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/surendra-kumar-07)
 
 ---
 
-## 👨‍💻 About Me
+## Summary
 
-```yaml
-name:        Somisetty Venkata Surendra Kumar
-role:        Aspiring AWS Cloud & DevOps Engineer
-education:   B.Tech, Computer Science & Engineering
-specialization: Cybersecurity, IoT & Blockchain Technology
-focus:       Cloud infrastructure, CI/CD, containers, Infrastructure as Code
-mindset:     Build. Automate. Deploy.
-```
+Computer Science graduate (B.Tech, CSE with specialization in Cybersecurity, IoT & Blockchain Technology) with hands-on experience in cloud infrastructure, CI/CD automation, and containerized deployments. My projects focus on practical infrastructure problems: automating releases, securing cluster access, and monitoring cloud resources across regions.
 
-I'm a Computer Science graduate focused on cloud and DevOps engineering. I learn by building: every project here is a hands-on attempt to solve a real infrastructure problem, from automating deployments to securing cluster access and provisioning cloud resources as code.
+**Target roles:** AWS Cloud Engineer · DevOps Engineer
 
-**What I'm aiming for:** AWS Cloud Engineer · DevOps Engineer
+## Current Focus
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔭 Currently Working On
-- Designing multi-service deployments on AWS
-- Extending CI/CD pipelines with containerized stages
-- Writing reusable Terraform modules
-- Building dashboards with Prometheus & Grafana
-
-</td>
-<td width="50%" valign="top">
-
-### 🌱 Currently Learning
-- Kubernetes workloads, networking & autoscaling
-- AWS architecture best practices (Well-Architected)
-- Observability: metrics, logs & alerting
-- Ansible configuration management
-
-</td>
-</tr>
-</table>
+| Building | Learning |
+|:--|:--|
+| Multi-service deployments on AWS | Kubernetes workloads, networking, and autoscaling |
+| CI/CD pipelines with containerized stages | AWS Well-Architected best practices |
+| Reusable Terraform modules | Observability: metrics, logs, and alerting |
+| Prometheus and Grafana dashboards | Ansible configuration management |
 
 ---
 
-## 🧰 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,linux,bash,python,docker,kubernetes,terraform,ansible,jenkins,git,github,githubactions,maven,prometheus,grafana,mysql,flask&perline=9" alt="Tech stack icons"/>
-
-</div>
+## Technical Skills
 
 | Domain | Tools & Services |
 |:--|:--|
-| ☁️ **Cloud (AWS)** | EC2 · S3 · IAM · VPC · EBS · RDS · Lambda · CloudWatch · Route 53 · CloudFront |
-| ⚙️ **CI/CD** | Jenkins · GitHub Actions · Maven · SonarQube · Nexus · GitHub Webhooks |
-| 🐳 **Containers & Orchestration** | Docker · Kubernetes (RBAC, CSR, Namespaces) |
-| 🏗️ **Infrastructure as Code** | Terraform · Ansible |
-| 🐧 **Linux & Scripting** | Linux Administration · Bash · Python (Boto3, Flask) |
-| 📊 **Monitoring** | CloudWatch · Prometheus · Grafana |
-| 🌐 **Networking** | DNS · HTTP/HTTPS · TCP/IP · Load Balancing |
-| 🗄️ **Databases** | MySQL · SQL · Amazon RDS |
+| **Cloud (AWS)** | EC2, S3, IAM, VPC, EBS, RDS, Lambda, CloudWatch, Route 53, CloudFront |
+| **CI/CD** | Jenkins, GitHub Actions, Maven, SonarQube, Nexus, GitHub Webhooks |
+| **Containers & Orchestration** | Docker, Docker Compose, Kubernetes (RBAC, CSR, Namespaces) |
+| **Infrastructure as Code** | Terraform, Ansible |
+| **Linux & Scripting** | Linux Administration, Bash, Python (Boto3, Flask) |
+| **Monitoring** | CloudWatch, Prometheus, Grafana |
+| **Networking** | DNS, HTTP/HTTPS, TCP/IP, Load Balancing |
+| **Databases** | MySQL, PostgreSQL, SQL, Amazon RDS |
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-### 01 · ☁️ CloudWatchX: AWS Multi-Region Monitoring Dashboard
+### CloudWatchX: AWS Multi-Region Monitoring Dashboard
 
-> A dashboard that collects and visualizes Amazon CloudWatch metrics across multiple AWS regions in one place.
+A dashboard that collects and visualizes Amazon CloudWatch metrics from multiple AWS regions in a single view.
 
 ```mermaid
 flowchart LR
@@ -95,24 +56,18 @@ flowchart LR
     C -.-> E
 ```
 
-- Pulls CloudWatch metrics from multiple regions using Boto3
-- Flask-based dashboard for unified visualization
-- Containerized with Docker for portable, repeatable deployments
-- Hosted on Amazon EC2
+- Retrieves CloudWatch metrics across regions using Boto3
+- Provides a unified Flask-based visualization layer
+- Packaged in Docker for portable, repeatable deployments on Amazon EC2
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-[**→ View Repository**](https://github.com/surendra-kumar-07/CloudwatchX_multiregion_AWS_infrasture_monitoring_dashboard)
+**Stack:** AWS · Python · Flask · Docker · Linux
+**Repository:** [CloudwatchX_multiregion_AWS_infrasture_monitoring_dashboard](https://github.com/surendra-kumar-07/CloudwatchX_multiregion_AWS_infrasture_monitoring_dashboard)
 
 ---
 
-### 02 · ⚙️ Automated Build-to-Release Solution for a Java Web Application
+### Automated Build-to-Release Pipeline for a Java Web Application
 
-> An end-to-end Jenkins pipeline that automates source integration, Maven builds, code quality checks, artifact storage, and WAR deployment to Apache Tomcat.
+An end-to-end Jenkins pipeline covering source integration, build, code quality analysis, artifact storage, and deployment to Apache Tomcat.
 
 ```mermaid
 flowchart LR
@@ -125,24 +80,18 @@ flowchart LR
     G --> H[Apache Tomcat]
 ```
 
-- Automated the release workflow from source code integration through build, quality analysis, artifact storage, and deployment.
-- Integrated SonarQube quality gates and Nexus artifact storage to improve code quality and release traceability.
-- Automated WAR deployment to Apache Tomcat using Jenkins pipelines for repeatable releases.
+- Automated the release workflow from commit to deployment
+- Enforced SonarQube quality gates and stored versioned artifacts in Nexus for traceability
+- Deployed WAR files to Apache Tomcat through Jenkins for consistent, repeatable releases
 
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![Nexus](https://img.shields.io/badge/Nexus-1B1C30?style=flat-square&logo=sonatype&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
-
-[**→ View Repository**](https://github.com/surendra-kumar-07/web-app)
+**Stack:** Jenkins · Git · Maven · SonarQube · Nexus · Apache Tomcat
+**Repository:** [web-app](https://github.com/surendra-kumar-07/web-app)
 
 ---
 
-### 03 · ☸️ Kubernetes RBAC: Secure Cluster Access Management
+### Kubernetes RBAC: Secure Cluster Access Management
 
-> Role-based access control for a Kubernetes cluster, giving users least-privilege access to namespace resources.
+Role-based access control that grants users least-privilege access to namespace resources.
 
 ```mermaid
 flowchart LR
@@ -156,19 +105,16 @@ flowchart LR
 
 - Certificate-based user authentication using the Kubernetes CSR workflow
 - Namespace-scoped Roles and RoleBindings
-- Fine-grained resource permission management
+- Fine-grained control over resource permissions
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+**Stack:** Kubernetes · Linux · Bash
+**Repository:** [View on GitHub](https://github.com/surendra-kumar-07)
 
-[**→ View Repository**](https://github.com/surendra-kumar-07)
+---
 
+### Containerized Multi-Service Business Application
 
-
-### 06 · 🐳 Containerized Multi-Service Business Application
-
-> A multi-container application setup using Docker Compose, with Nginx as a reverse proxy and PostgreSQL for data storage.
+A multi-container application orchestrated with Docker Compose, using Nginx as a reverse proxy and PostgreSQL for persistent storage.
 
 ```mermaid
 flowchart LR
@@ -178,33 +124,28 @@ flowchart LR
     A --> V[Persistent Volume]
 ```
 
-- Containerized an application with Nginx reverse proxy and PostgreSQL using Docker Compose.
-- Implemented multi-stage builds, non-root containers, health checks, and persistent volumes.
-- Published versioned Docker images to Docker Hub for deployment and rollback.
+- Containerized the application, reverse proxy, and database with Docker Compose
+- Applied multi-stage builds, non-root containers, health checks, and persistent volumes
+- Published versioned images to Docker Hub to support deployment and rollback
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[**→ Explore GitHub Repositories**](https://github.com/surendra-kumar-07/Docker-web-app)
+**Stack:** Docker · Docker Compose · Nginx · PostgreSQL · Docker Hub
+**Repository:** [Docker-web-app](https://github.com/surendra-kumar-07/Docker-web-app)
 
 ---
 
-## 🏆 Achievements & Experience
+## Achievements & Experience
 
 | | |
 |:--|:--|
-| 🥇 **Best Paper Award** | ICICC 2026 |
-| 📜 **Certification** | NPTEL: Operating System Fundamentals |
-| 📜 **Certification** | HackerRank: SQL (Basic) |
-| 💼 **Internship** | Python Django Intern, Assistive Infotech |
-| 🎓 **Education** | B.Tech CSE (Cybersecurity, IoT & Blockchain Technology) |
+| **Best Paper Award** | ICICC 2026 |
+| **Internship** | Python Django Intern, Assistive Infotech |
+| **Certification** | NPTEL: Operating System Fundamentals |
+| **Certification** | HackerRank: SQL (Basic) |
+| **Education** | B.Tech, Computer Science & Engineering (Cybersecurity, IoT & Blockchain Technology) |
 
 ---
 
-## 🗺️ Learning Roadmap
+## Learning Roadmap
 
 ```mermaid
 flowchart LR
@@ -225,36 +166,13 @@ flowchart LR
     style H fill:#334155,color:#fff
 ```
 
-<sub>Dark blue = completed or hands-on · Light blue = in progress · Grey = upcoming</sub>
+<sub>Dark blue: completed · Light blue: in progress · Grey: upcoming</sub>
 
 ---
 
-## 📊 GitHub Analytics
+## Contact
 
-<div align="center">
+Open to internships, junior Cloud/DevOps roles, and collaboration on cloud and automation projects.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=surendra-kumar-07&show_icons=true&hide_border=true&bg_color=020617&title_color=22D3EE&icon_color=0EA5E9&text_color=F8FAFC" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surendra-kumar-07&layout=compact&hide_border=true&bg_color=020617&title_color=22D3EE&text_color=F8FAFC" alt="Top languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=surendra-kumar-07&hide_border=true&background=020617&ring=0EA5E9&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F8FAFC&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="Streak stats"/>
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm open to **internships, junior cloud/DevOps roles, and collaboration** on cloud and automation projects.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-020617?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/surendra-kumar-07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/somisetty-venkata-surendra-kumar-48b086320/)
-
-**☁️ Engineer the cloud. Automate the future.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:020617&height=120&section=footer" alt="Footer"/>
-
-</div>
+- LinkedIn: [somisetty-venkata-surendra-kumar](https://www.linkedin.com/in/somisetty-venkata-surendra-kumar-48b086320/)
+- GitHub: [surendra-kumar-07](https://github.com/surendra-kumar-07)
