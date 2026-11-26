@@ -106,7 +106,7 @@ flowchart LR
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-[**→ View Repository**](https://github.com/surendra-kumar-07/CloudWatchX-Multi-Region-AWS-Infrastructure-Monitoring-Dashboard)
+[**→ View Repository**](https://github.com/surendra-kumar-07/CloudwatchX_multiregion_AWS_infrasture_monitoring_dashboard)
 
 ---
 
@@ -164,57 +164,7 @@ flowchart LR
 
 [**→ View Repository**](https://github.com/surendra-kumar-07)
 
----
 
-### 04 · 🏗️ AWS Infrastructure Automation with Terraform
-
-> Provisioning and managing AWS infrastructure as code with reusable, parameterized configurations.
-
-```mermaid
-flowchart LR
-    A[Terraform Config] --> B[terraform init]
-    B --> C[terraform plan]
-    C --> D[terraform apply]
-    D --> E[AWS Resources]
-    E -.->|terraform destroy| F[Clean Teardown]
-```
-
-- Provider configuration and AWS resource provisioning
-- Input variables and outputs for reusable configurations
-- Full infrastructure lifecycle management (create, update, destroy)
-
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-[**→ View Repository**](https://github.com/surendra-kumar-07)
-
-### 05 · ☸️ Scalable Microservices Platform with Autoscaling and Monitoring
-
-> A Kubernetes-based multi-service platform with traffic routing, autoscaling, rollout controls, and observability.
-
-```mermaid
-flowchart LR
-    U[Users] --> I[Ingress]
-    I --> S[Kubernetes Services]
-    S --> D[Deployments / Pods]
-    D --> H[HPA Autoscaling]
-    D --> P[Prometheus]
-    P --> G[Grafana Dashboards]
-```
-
-- Deployed multi-service applications on Kubernetes using Deployments, Services, Ingress, and health probes.
-- Configured Horizontal Pod Autoscaling (HPA), rolling updates, and rollback strategies to support application availability.
-- Created Prometheus and Grafana dashboards to monitor application performance and resource usage.
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-[**→ Explore GitHub Repositories**](https://github.com/surendra-kumar-07?tab=repositories)
-
----
 
 ### 06 · 🐳 Containerized Multi-Service Business Application
 
@@ -238,7 +188,7 @@ flowchart LR
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[**→ Explore GitHub Repositories**](https://github.com/surendra-kumar-07?tab=repositories)
+[**→ Explore GitHub Repositories**](https://github.com/surendra-kumar-07/Docker-web-app)
 
 ---
 
